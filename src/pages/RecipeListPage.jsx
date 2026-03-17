@@ -57,8 +57,7 @@ function RecipeListPage() {
           <p className="eyebrow">Recipe Studio</p>
           <h1>Find your next favorite meal</h1>
           <p>
-            Browse curated dishes, view full recipe details, and add your own creations with instant PostgreSQL
-            persistence.
+            Browse handpicked dishes, explore full recipe details, and save your own creations in one place.
           </p>
         </div>
 

@@ -490,5 +490,34 @@
     ],
     "createdAt": "2026-03-17T02:20:32.821Z",
     "updatedAt": "2026-03-17T02:20:32.821Z"
+  },
+  {
+    "id": 15,
+    "slug": "the-best-burrito-ever",
+    "title": "the best burrito ever",
+    "description": "no lie, ask Vanessa",
+    "imageUrl": "https://picsum.photos/seed/custom-recipe/900/600",
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "servings": 2,
+    "difficulty": "Easy",
+    "tags": [
+      "Just Drive"
+    ],
+    "ingredients": [
+      "half chicken",
+      "half sofritas",
+      "brown rice",
+      "tomatillo red sauce",
+      "cheese",
+      "AND THATS IT!"
+    ],
+    "instructions": [
+      "get in your car",
+      "drive to Chipotle",
+      "order"
+    ],
+    "createdAt": "2026-03-17T02:40:01.603Z",
+    "updatedAt": "2026-03-17T02:40:01.603Z"
   }
 ]
